@@ -6,7 +6,12 @@
   "scripts": {
     "test": "playwright test",
     "test:headed": "playwright test --headed",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "exercise:01": "tsx learning/01-typescript-basics.ts",
+    "exercise:02": "tsx learning/02-test-results.ts",
+    "exercise:03": "tsx learning/03-test-summary.ts",
+    "exercise:04": "tsx learning/04-test-case.ts",
+    "exercise:05": "tsx learning/05-test-suite.ts"
   },
   "repository": {
     "type": "git",
@@ -23,6 +28,7 @@
   "devDependencies": {
     "@playwright/test": "^1.65.2",
     "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
     "typescript": "^7.0.2"
   }
 }
