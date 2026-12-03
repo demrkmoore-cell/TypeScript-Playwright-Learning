@@ -11,7 +11,7 @@ A hands-on learning project focused on building browser automation skills with T
 
 ## Project Structure
 
-- tests/ — Playwright browser tests
+- tests/ — Playwright browser tests and custom fixtures
 - learning/ — TypeScript exercises and Playwright learning documentation
 - playwright.config.ts
 - tsconfig.json
@@ -52,6 +52,7 @@ Check TypeScript:
 | 04 | Test Case Management |
 | 05 | Test Suite Management |
 | 06 | Playwright Debugging and Locator Inspection |
+| 07 | Playwright Fixtures and Test Isolation |
 
 See the `learning/` directory for exercise source files and documentation.
 
@@ -67,7 +68,13 @@ See the `learning/` directory for exercise source files and documentation.
 - [x] Complete TypeScript exercises 01–05
 - [x] Practice Playwright CLI debugging and locator inspection
 - [x] Improve homepage locator precision
-- [x] Verify all five browser tests pass
+- [x] Verify all five original browser tests pass
+- [x] Create reusable Playwright custom fixture
+- [x] Practice fixture setup and the `use()` lifecycle
+- [x] Verify browser context and local storage isolation
+- [x] Practice browser storage cleanup
+- [x] Run fixture tests with two workers
+- [x] Verify all 10 browser tests pass
 
 ## Learning Goals
 
@@ -75,6 +82,7 @@ See the `learning/` directory for exercise source files and documentation.
 - Practice Playwright locators and assertions
 - Build reliable browser automation tests
 - Learn test organization and debugging
+- Understand fixtures and test isolation
 - Integrate automated tests with GitHub Actions
 
 This repository documents hands-on learning and practical exercises.
