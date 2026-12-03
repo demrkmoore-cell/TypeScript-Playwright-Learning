@@ -55,6 +55,7 @@ Check TypeScript:
 | 07 | Playwright Fixtures and Test Isolation |
 | 08 | Playwright API Testing |
 | 09 | Playwright API CRUD Testing |
+| 10 | Playwright Network Interception and API Mocking |
 
 See the `learning/` directory for exercise source files and documentation.
 
@@ -85,6 +86,10 @@ See the `learning/` directory for exercise source files and documentation.
 - [x] Practice API CRUD operations with GET, POST, PUT, PATCH, and DELETE
 - [x] Validate API responses for PUT, PATCH, and DELETE requests
 - [x] Verify all 10 API tests pass
+- [x] Practice network interception with `page.route()`
+- [x] Mock successful API responses with `route.fulfill()`
+- [x] Simulate HTTP 500 and 404 responses
+- [x] Verify all 23 browser and API tests pass
 
 ## Learning Goals
 
@@ -95,6 +100,7 @@ See the `learning/` directory for exercise source files and documentation.
 - Understand fixtures and test isolation
 - Practice API testing and response validation
 - Practice REST API CRUD operations and HTTP method validation
+- Practice network interception and API response mocking
 - Integrate automated tests with GitHub Actions
 
 This repository documents hands-on learning and practical exercises.
