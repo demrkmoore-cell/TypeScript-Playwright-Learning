@@ -53,6 +53,7 @@ Check TypeScript:
 | 05 | Test Suite Management |
 | 06 | Playwright Debugging and Locator Inspection |
 | 07 | Playwright Fixtures and Test Isolation |
+| 08 | Playwright API Testing |
 
 See the `learning/` directory for exercise source files and documentation.
 
@@ -75,6 +76,11 @@ See the `learning/` directory for exercise source files and documentation.
 - [x] Practice browser storage cleanup
 - [x] Run fixture tests with two workers
 - [x] Verify all 10 browser tests pass
+- [x] Practice Playwright API testing with GET and POST requests
+- [x] Validate API status codes, headers, and JSON responses
+- [x] Test API query parameters and missing resources
+- [x] Validate API response data types
+- [x] Verify all 17 browser and API tests pass
 
 ## Learning Goals
 
@@ -83,6 +89,7 @@ See the `learning/` directory for exercise source files and documentation.
 - Build reliable browser automation tests
 - Learn test organization and debugging
 - Understand fixtures and test isolation
+- Practice API testing and response validation
 - Integrate automated tests with GitHub Actions
 
 This repository documents hands-on learning and practical exercises.
