@@ -54,6 +54,7 @@ Check TypeScript:
 | 06 | Playwright Debugging and Locator Inspection |
 | 07 | Playwright Fixtures and Test Isolation |
 | 08 | Playwright API Testing |
+| 09 | Playwright API CRUD Testing |
 
 See the `learning/` directory for exercise source files and documentation.
 
@@ -81,6 +82,9 @@ See the `learning/` directory for exercise source files and documentation.
 - [x] Test API query parameters and missing resources
 - [x] Validate API response data types
 - [x] Verify all 17 browser and API tests pass
+- [x] Practice API CRUD operations with GET, POST, PUT, PATCH, and DELETE
+- [x] Validate API responses for PUT, PATCH, and DELETE requests
+- [x] Verify all 10 API tests pass
 
 ## Learning Goals
 
@@ -90,6 +94,7 @@ See the `learning/` directory for exercise source files and documentation.
 - Learn test organization and debugging
 - Understand fixtures and test isolation
 - Practice API testing and response validation
+- Practice REST API CRUD operations and HTTP method validation
 - Integrate automated tests with GitHub Actions
 
 This repository documents hands-on learning and practical exercises.

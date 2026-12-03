@@ -76,3 +76,49 @@ test('GET response contains fields with the expected data types', async ({ reque
   expect(typeof post.title).toBe('string');
   expect(typeof post.body).toBe('string');
 });
+
+test('PUT request returns the updated post data', async ({ request }) => {
+  const updatedPost = {
+    id: 1,
+    title: 'Updated Playwright API Testing',
+    body: 'Learning how to test PUT requests.',
+    userId: 1,
+  };
+
+  const response = await request.put(`${apiBaseUrl}/posts/1`, {
+    data: updatedPost,
+  });
+
+  const returnedPost = await response.json();
+
+  expect(response.status()).toBe(200);
+  expect(returnedPost.id).toBe(updatedPost.id);
+  expect(returnedPost.title).toBe(updatedPost.title);
+  expect(returnedPost.body).toBe(updatedPost.body);
+  expect(returnedPost.userId).toBe(updatedPost.userId);
+});
+
+test('PATCH request returns the partially updated post data', async ({ request }) => {
+  const partialUpdate = {
+    title: 'Partially Updated Playwright API Testing',
+  };
+
+  const response = await request.patch(`${apiBaseUrl}/posts/1`, {
+    data: partialUpdate,
+  });
+
+  const returnedPost = await response.json();
+
+  expect(response.status()).toBe(200);
+  expect(returnedPost.id).toBe(1);
+  expect(returnedPost.title).toBe(partialUpdate.title);
+  expect(returnedPost.body).toBeTruthy();
+  expect(returnedPost.userId).toBe(1);
+});
+
+test('DELETE request returns a successful response', async ({ request }) => {
+  const response = await request.delete(`${apiBaseUrl}/posts/1`);
+
+  expect(response.status()).toBe(200);
+  expect(response.ok()).toBeTruthy();
+});
