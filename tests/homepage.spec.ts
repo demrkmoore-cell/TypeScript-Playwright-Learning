@@ -6,8 +6,9 @@ test('Playwright homepage loads successfully', async ({ page }) => {
   await expect(page).toHaveTitle(/Playwright/);
 
   const heading = page.getByRole('heading', {
-    name: /Playwright/,
+    level: 1,
+    name: 'Playwright enables reliable web automation for testing, scripting, and AI agents.',
   });
 
-  await expect(heading.first()).toBeVisible();
+  await expect(heading).toBeVisible();
 });

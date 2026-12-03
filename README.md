@@ -11,7 +11,8 @@ A hands-on learning project focused on building browser automation skills with T
 
 ## Project Structure
 
-- tests/homepage.spec.ts
+- tests/ — Playwright browser tests
+- learning/ — TypeScript exercises and Playwright learning documentation
 - playwright.config.ts
 - tsconfig.json
 - package.json
@@ -41,6 +42,19 @@ Check TypeScript:
 
     npm run typecheck
 
+## Learning Exercises
+
+| Exercise | Topic |
+|---|---|
+| 01 | TypeScript Basics |
+| 02 | Test Results |
+| 03 | Test Summary |
+| 04 | Test Case Management |
+| 05 | Test Suite Management |
+| 06 | Playwright Debugging and Locator Inspection |
+
+See the `learning/` directory for exercise source files and documentation.
+
 ## Learning Progress
 
 - [x] Initialize Node.js project
@@ -50,6 +64,10 @@ Check TypeScript:
 - [x] Create first browser test
 - [x] Verify browser test execution
 - [x] Verify TypeScript compilation
+- [x] Complete TypeScript exercises 01–05
+- [x] Practice Playwright CLI debugging and locator inspection
+- [x] Improve homepage locator precision
+- [x] Verify all five browser tests pass
 
 ## Learning Goals
 
