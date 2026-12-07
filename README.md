@@ -90,6 +90,9 @@ See the `learning/` directory for exercise source files and documentation.
 - [x] Mock successful API responses with `route.fulfill()`
 - [x] Simulate HTTP 500 and 404 responses
 - [x] Verify all 23 browser and API tests pass
+- [x] Create Docker image using the official Playwright container
+- [x] Run TypeScript type-checking inside Docker
+- [x] Execute all 23 existing Playwright tests inside Docker
 
 ## Learning Goals
 
@@ -102,5 +105,35 @@ See the `learning/` directory for exercise source files and documentation.
 - Practice REST API CRUD operations and HTTP method validation
 - Practice network interception and API response mocking
 - Integrate automated tests with GitHub Actions
+- Containerize Playwright test execution with Docker
 
 This repository documents hands-on learning and practical exercises.
+
+## Docker Test Execution
+
+This project supports running the existing TypeScript and Playwright test suite inside a Docker container using the official Microsoft Playwright image.
+
+### Build the Docker image
+
+    sudo docker build -t typescript-playwright-learning:1.0 .
+
+### Run TypeScript type-checking
+
+    sudo docker run --rm typescript-playwright-learning:1.0 npm run typecheck
+
+### Run Playwright tests
+
+    sudo docker run --rm typescript-playwright-learning:1.0
+
+The Docker image uses Playwright version 1.65.2 with its matching browser environment. Dependencies are installed with `npm ci` using the project lockfile.
+
+### Docker Files
+
+- Dockerfile — Defines the Playwright test execution environment.
+- .dockerignore — Excludes unnecessary files from the Docker build context.
+
+### Verified Docker Results
+
+- Docker image built successfully.
+- TypeScript type-check completed successfully inside the container.
+- All 23 existing Playwright tests passed inside the container.
