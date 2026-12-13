@@ -1,6 +1,6 @@
 # TypeScript Playwright Learning
 
-A hands-on learning project focused on building browser automation skills with TypeScript and Playwright.
+A practical TypeScript and Playwright test automation project demonstrating browser UI testing, REST API testing, reusable fixtures, CRUD validation, network interception and response mocking, TypeScript type checking, Dockerized test execution, and GitHub Actions CI. The repository also documents the exercises used to build and verify those skills.
 
 ## Technology
 
@@ -108,6 +108,10 @@ See the `learning/` directory for exercise source files and documentation.
 - Containerize Playwright test execution with Docker
 
 This repository documents hands-on learning and practical exercises.
+
+## Continuous Integration
+
+GitHub Actions runs the TypeScript type check and Playwright test suite on pushes and pull requests targeting `main`, with a manual workflow-dispatch option. The [GitHub Actions page](https://github.com/demrkmoore-cell/TypeScript-Playwright-Learning/actions) shows the current run history and logs.
 
 ## Docker Test Execution
 
